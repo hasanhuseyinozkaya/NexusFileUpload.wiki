@@ -1,4 +1,4 @@
-` string nexusUrl = _configuration["NexusUrl"];
+'string nexusUrl = _configuration["NexusUrl"];
                 string nexusCredentials = _configuration["NexusCredentials"];
                 string condoLifeRepositoryName = _configuration["CondoLifeNexusRepositoryName"];
                 var client = new HttpClient();
@@ -13,4 +13,4 @@
                 ByteArrayContent bytes = new ByteArrayContent(data);
                 HttpContent fileContent = bytes;
                 var fileResult = client.PutAsync("repository/" + condoLifeRepositoryName + "/" + fileUrl, fileContent)
-                    .Result;`
+                    .Result;'
